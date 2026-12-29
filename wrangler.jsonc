@@ -1,0 +1,14 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  // Worker qui sert www.cooksbrad.fr. Voir docs/DEPLOIEMENT.md avant toute publication.
+  "name": "cooksbrad",
+  "compatibility_date": "2026-11-20",
+  // Les domaines se gèrent dans Cloudflare : aucune adresse workers.dev ni aperçu public.
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

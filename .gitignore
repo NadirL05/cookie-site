@@ -27,3 +27,6 @@ pnpm-debug.log*
 .superpowers/
 .aider*
 .vercel
+
+# cache local de wrangler
+.wrangler/
